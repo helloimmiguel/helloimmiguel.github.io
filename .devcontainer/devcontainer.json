@@ -1,0 +1,16 @@
+{
+  "name": "sptm-research",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
+  "features": {
+    "ghcr.io/devcontainers/features/python:3.12": {},
+    "ghcr.io/devcontainers/features/java:21": {}
+  },
+  "postCreateCommand": "bash .devcontainer/setup.sh",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-python.python", "redhat.java"]
+    }
+  },
+  // 32 GB RAM minimum for Ghidra headless on full SPTM decompile
+  "hostRequirements": { "memory": "32gb", "storage": "64gb" }
+}
